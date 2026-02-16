@@ -1,0 +1,7 @@
+{
+  "board": "NUCLEO-WL55JC1",
+  "device": "STM32WL55JCI6",
+  "toolchain": "GCC",
+  "core": "Cortex-M4",
+  "order": 0
+}

@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "STM32 Flash (Only)",
+            "type": "node-terminal",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "command": "/opt/st/stm32cubeclt_1.20.0/STM32CubeProgrammer/bin/STM32_Programmer_CLI -c port=SWD mode=UR -w ${workspaceFolder}/build/Debug/STM32WL55JCIx_peripherals_api.elf -v -rst",
+            "preLaunchTask": "Build Debug"
+        },
+        {
+            "name": "STM32 Debug (ST-LINK)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/Debug/STM32WL55JCIx_peripherals_api.elf",
+            "servertype": "stlink",
+            "device": "STM32WL55JCIx",
+            "interface": "swd",
+            "runToEntryPoint": "main",
+            "preLaunchTask": "Build Debug",
+            "stlinkPath": "/opt/st/stm32cubeclt_1.20.0/STLink-gdb-server/bin/ST-LINK_gdbserver",
+            "stm32cubeprogrammer": "/opt/st/stm32cubeclt_1.20.0/STM32CubeProgrammer/bin",
+            "armToolchainPath": "/opt/st/stm32cubeclt_1.20.0/GNU-tools-for-STM32/bin",
+            "showDevDebugOutput": "none"
+        }
+    ]
+}

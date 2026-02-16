@@ -1,0 +1,13 @@
+{
+    "recommendations": [
+        "ms-vscode.cmake-tools",
+        "ms-vscode.cpptools",
+        "marus25.cortex-debug",
+        "stmicroelectronics.stm32-vscode-extension",
+        "stmicroelectronics.stm32cube-ide-core",
+        "stmicroelectronics.stm32cube-ide-clangd",
+        "stmicroelectronics.stm32cube-ide-project-manager",
+        "stmicroelectronics.stm32cube-ide-debug-core",
+        "stmicroelectronics.stm32cube-ide-debug-stlink-gdbserver"
+    ]
+}
